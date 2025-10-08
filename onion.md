@@ -71,3 +71,5 @@ RAII（Resource Acquisition is Initialization）是一种 programming idiom，�
 
 # 专栏：面向对象是最适合分布式编程的范式
 面向对象将数据与操作绑定为对象，并提倡使用抽象封装、继承多态的特性，使其成为最适合分布式编程的范式（没有人提到代码复用、复杂度管理、大型团队合作）。
+
+# 专题：如何自学编程
